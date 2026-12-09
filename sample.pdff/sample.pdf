@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1248 >>
+stream
+BT
+72 740 Td
+/F1 18 Tf
+(Lecture 2: Document Loading and Text Splitting) Tj
+0 -20 Td
+0 -20 Td
+/F1 12 Tf
+(1. Overview) Tj
+0 -20 Td
+/F1 11 Tf
+(This sample PDF provides structured text for testing document loaders) Tj
+0 -20 Td
+/F1 11 Tf
+(and text splitters in Python. Extracting text cleanly from PDFs and) Tj
+0 -20 Td
+/F1 11 Tf
+(spreadsheets is the first step in building RAG and NLP pipelines.) Tj
+0 -20 Td
+0 -20 Td
+/F1 12 Tf
+(2. Key Topics Covered) Tj
+0 -20 Td
+/F1 11 Tf
+(- Loading PDF documents page by page using PyPDF or LangChain loaders.) Tj
+0 -20 Td
+/F1 11 Tf
+(- Reading tabular data from Excel \(.xlsx\) files with pandas or openpyxl.) Tj
+0 -20 Td
+/F1 11 Tf
+(- Splitting long documents into overlapping chunks for embeddings.) Tj
+0 -20 Td
+/F1 11 Tf
+(- Preserving metadata such as source filename and page number.) Tj
+0 -20 Td
+0 -20 Td
+/F1 12 Tf
+(3. Example Workflow) Tj
+0 -20 Td
+/F1 11 Tf
+(First, load sample.pdf and sample.xlsx from the project directory.) Tj
+0 -20 Td
+/F1 11 Tf
+(Next, pass the extracted text into a recursive character text splitter) Tj
+0 -20 Td
+/F1 11 Tf
+(with a chunk size of 500 characters and an overlap of 50 characters.) Tj
+0 -20 Td
+/F1 11 Tf
+(Finally, inspect the generated chunks to verify clean boundaries.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001540 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1610
+%%EOF
